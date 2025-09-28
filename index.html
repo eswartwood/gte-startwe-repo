@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Global Token Exchange — Mint</title>
+  <link rel="stylesheet" href="src/style.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/ethers@6.13.1/dist/ethers.umd.min.js"></script>
+  <script defer src="src/config.js"></script>
+  <script defer src="src/script.js"></script>
+</head>
+<body>
+  <main>
+    <h1>MINT. OWN. MONETIZE.</h1>
+    <p class="subtitle">Global Token Exchange — Demo Mint (Polygon Amoy)</p>
+
+    <div class="actions">
+      <button id="connectBtn">Connect Wallet</button>
+    </div>
+
+    <label for="tokenUri">Token URI (IPFS):</label>
+    <input id="tokenUri" type="text" value="ipfs://QmExample/metadata.json" />
+
+    <div class="actions">
+      <button id="mintMediaBtn">Mint Media</button>
+      <button id="mintAssetBtn">Mint Asset</button>
+    </div>
+
+    <pre id="log"></pre>
+  </main>
+</body>
+</html>
